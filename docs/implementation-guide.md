@@ -134,7 +134,7 @@ Performed restore testing for:
 
 Verified restored resources and their availability.
 
-## 13. Troubleshooting
+## **13. Troubleshooting**
 
 Resolved S3 backup and restore permission errors by attaching the following AWS-managed policies to `AWSBackupDefaultServiceRole`:
 
@@ -142,3 +142,4 @@ Resolved S3 backup and restore permission errors by attaching the following AWS-
 - `AWSBackupServiceRolePolicyForS3Restore`
 
 Successfully retried the backup and restore operations.
+Verified that both operations completed successfully.

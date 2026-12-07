@@ -77,9 +77,9 @@ During EFS setup, the file system could not initially be mounted on the EC2 inst
 - Verified the EFS mount target and security group configuration.
 - Mounted the file system using NFS.
 
-### Result
+### **Result**
 
-EFS was successfully mounted on the EC2 instance and file sharing was verified.
+The EFS file system was successfully mounted on the recovery EC2 instance using NFS. Verified that files could be accessed and shared between EC2 instances.
 
 ## 5. Important IAM Policies Used
 

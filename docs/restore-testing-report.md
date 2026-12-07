@@ -77,9 +77,12 @@ The objective was to verify that backed-up AWS resources could be restored succe
 - Checked the restored bucket and objects.
 - Confirmed that the original S3 bucket remained unchanged.
 
-### Expected Result
+### **Actual Result**
 
-The destination bucket should contain the restored objects without modifying the original bucket.
+- The S3 restore job completed successfully.
+- Verified that `newbucket-project4recovery` was created.
+- Confirmed that the restored objects were accessible.
+- Verified that the original S3 bucket remained unchanged.
 
 ## 7. Restore Testing Summary
 

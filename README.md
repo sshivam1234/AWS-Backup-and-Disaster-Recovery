@@ -1,10 +1,10 @@
 # AWS Backup and Disaster Recovery Project
 
-## Project Overview
+## **Project Overview**
 
 This project demonstrates an AWS Backup and Disaster Recovery solution designed to protect critical AWS resources, automate backup operations, monitor backup activities, and restore resources during disaster recovery scenarios.
 
-The project implements centralized backup management, scheduled backups, cross-region backup copies, S3 versioning, lifecycle management, monitoring, and automated failure notifications.
+The project implements centralized backup management for EC2, EFS, and RDS resources, scheduled daily backups, manual cross-region backup copying, separate S3 backup and restore operations, S3 versioning, lifecycle management, monitoring, and failure notifications.
 
 The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup copies stored in N. Virginia (`us-east-1`).
 

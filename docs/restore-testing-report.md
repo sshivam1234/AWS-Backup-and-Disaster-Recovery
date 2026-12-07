@@ -61,9 +61,10 @@ The objective was to verify that backed-up AWS resources could be restored succe
 - Restored the database into a separate DB instance.
 - Checked the restored database status.
 
-### Expected Result
+### **Actual Result**
 
-The restored RDS database should reach Available status.
+- Successfully restored the RDS recovery point into a separate DB instance.
+- Verified that the restored database instance reached `Available` status.
 
 ## 6. S3 Recovery Testing
 

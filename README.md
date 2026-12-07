@@ -124,7 +124,7 @@ flowchart TB
 - Executed an on-demand EC2 backup.
 - Verified successful backup completion.
 
-### 6. Cross-Region Backup**
+### 6. Cross-Region Backup
 
 - Created destination backup vault `Project4-DR-Vault` in N. Virginia.
 - Primary Region: `ap-south-1` (Mumbai).

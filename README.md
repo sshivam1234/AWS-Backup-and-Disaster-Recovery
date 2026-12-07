@@ -38,40 +38,45 @@ The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup c
 
 ## Project Architecture
 
-```text
-                 PRIMARY AWS REGION
-                  Mumbai (ap-south-1)
-                          |
-          +---------------+---------------+
-          |               |               |
-         EC2             EFS             RDS
-          |               |               |
-          +---------------+---------------+
-                          |
-                     Amazon S3
-                          |
-                      AWS Backup
-                          |
-                 Project4-Backup-Vault
-                          |
-                   Cross-Region Copy
-                          |
-              +-----------+-----------+
-              |                       |
-         N. Virginia              us-east-1
-              |
-       Project4-DR-Vault
-              |
-       Disaster Recovery
 
-Monitoring and Notifications:
+```mermaid
+flowchart TB
+    subgraph PRIMARY["Primary AWS Region - Mumbai (ap-south-1)"]
+        EC2["Amazon EC2"]
+        EFS["Amazon EFS"]
+        RDS["Amazon RDS"]
+        S3["Amazon S3"]
 
-CloudWatch + EventBridge
-          |
-          SNS
-          |
-     Email Alerts
+        BACKUP["AWS Backup"]
+        VAULT["Project4-Backup-Vault"]
+
+        EC2 --> BACKUP
+        EFS --> BACKUP
+        RDS --> BACKUP
+        S3 --> BACKUP
+        BACKUP --> VAULT
+    end
+
+    subgraph DR["Disaster Recovery Region - N. Virginia (us-east-1)"]
+        DRVAULT["Project4-DR-Vault"]
+        RECOVERY["Disaster Recovery"]
+        DRVAULT --> RECOVERY
+    end
+
+    VAULT -->|"Cross-Region Copy"| DRVAULT
+
+    subgraph MONITORING["Monitoring and Notifications"]
+        CW["Amazon CloudWatch"]
+        EB["Amazon EventBridge"]
+        SNS["Amazon SNS"]
+        EMAIL["Email Alerts"]
+
+        CW --> SNS
+        EB --> SNS
+        SNS --> EMAIL
+    end
 ```
+
 
 ## Implementation Steps
 

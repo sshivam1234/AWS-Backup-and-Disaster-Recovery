@@ -46,9 +46,12 @@ The objective was to verify that backed-up AWS resources could be restored succe
 - `test.txt`
 - `server2.txt`
 
-### Expected Result
+### **Actual Result**
 
-The restored EFS file system should be mountable and the original backed-up files should be accessible.
+- Successfully restored the EFS file system.
+- Mounted the restored file system on the recovery EC2 instance.
+- Verified that `test.txt` and `server2.txt` were accessible.
+- Confirmed that the restored files contained the expected data.
 
 ## 5. RDS Recovery Testing
 

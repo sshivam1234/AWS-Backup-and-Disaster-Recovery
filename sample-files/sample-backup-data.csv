@@ -1,0 +1,5 @@
+File_Name,File_Type,Department,Backup_Status
+employee-records.csv,CSV,HR,Completed
+project-report.pdf,PDF,IT,Completed
+customer-data.csv,CSV,Sales,Completed
+invoice-records.xlsx,XLSX,Finance,Completed

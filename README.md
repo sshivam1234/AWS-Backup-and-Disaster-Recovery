@@ -239,25 +239,25 @@ Implementation screenshots are organized into the following folders.
 
 Contains AWS Backup dashboard, backup plan, daily backup rule, retention policy, resource assignment, backup vault, and completed backup job.
 
-View Backup Configuration Screenshots
+[View Backup Configuration Screenshots](screenshots/01-backup-configuration/)
 
 ### 2. Cross-Region Disaster Recovery
 
 Contains destination vault, cross-region copy configuration, completed copy job, and destination recovery point.
 
-View Cross-Region Disaster Recovery Screenshots
+[View Cross-Region Disaster Recovery Screenshots](screenshots/02-cross-region-disaster-recovery/)
 
 ### 3. S3 Versioning and Lifecycle Management
 
 Contains S3 bucket overview, versioning configuration, lifecycle configuration, and enabled lifecycle rule.
 
-View S3 Screenshots
+[View S3 Screenshots](screenshots/03-s3-versioning-lifecycle/)
 
 ### 4. Restore Testing
 
 Contains restore job, restored EC2 instance, application verification, and EFS recovery evidence where applicable.
 
-View Restore Testing Screenshots
+[View Restore Testing Screenshots](screenshots/04-restore-testing/)
 
 ## Project Outcomes
 

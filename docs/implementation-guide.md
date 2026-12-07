@@ -32,12 +32,14 @@
 - Restored the database into a separate recovery instance.
 - Verified the restored database status.
 
-## 5. S3 Setup
+## **5. S3 Setup**
 
 - Created S3 bucket `project4-backup-shivam-2026`.
 - Enabled bucket versioning.
-- Configured S3 backup and restore operations.
+- Configured separate S3 backup and restore operations.
+- Restored S3 backup data into a new recovery bucket named `newbucket-project4recovery`.
 - Created lifecycle rule `Project4-S3-Lifecycle-Rule`.
+- Verified the S3 restore operation and recovered objects.
 
 ## 6. AWS Backup Configuration
 

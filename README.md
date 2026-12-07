@@ -40,6 +40,9 @@ The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup c
 
 
 
+The following diagram illustrates the AWS backup and disaster recovery architecture.
+
+```mermaid
 flowchart TB
 
     subgraph PRIMARY["Primary AWS Region - Mumbai (ap-south-1)"]
@@ -78,6 +81,7 @@ flowchart TB
         EB --> SNS
         SNS --> EMAIL
     end
+```
 
 
 

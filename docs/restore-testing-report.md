@@ -93,8 +93,10 @@ The objective was to verify that backed-up AWS resources could be restored succe
 | RDS | Restored database | Restored DB instance reached Available status |
 | S3 | Restored to new bucket | Restore completed; bucket and objects verified |
 
-## 8. Conclusion
+## **8. Conclusion**
 
-Restore testing demonstrated the recovery process for EC2, EFS, RDS, and S3 resources.
+Restore testing successfully demonstrated the recovery of EC2, EFS, RDS, and S3 resources.
 
-The testing helped verify backup availability, recovery procedures, and the importance of maintaining a disaster recovery solution.
+The restored resources were verified through instance status checks, web server accessibility, EFS file verification, RDS availability, and S3 object verification.
+
+These tests demonstrated the importance of regular backups, recovery validation, and disaster recovery planning for maintaining data availability.

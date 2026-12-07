@@ -124,16 +124,15 @@ flowchart TB
 - Executed an on-demand EC2 backup.
 - Verified successful backup completion.
 
-### 6. Cross-Region Backup
+### 6. Cross-Region Backup**
 
-- Created destination backup vault `Project4-DR-Vault`.
-- Configured cross-region backup copies.
+- Created destination backup vault `Project4-DR-Vault` in N. Virginia.
 - Primary Region: `ap-south-1` (Mumbai).
 - Destination Region: `us-east-1` (N. Virginia).
 - Configured one-week retention for copied recovery points.
-- Executed a manual recovery-point copy.
-- Verified that the copy job completed successfully.
-- Verified the recovery point in the destination vault.
+- Initiated a manual cross-region copy of an EC2 recovery point.
+- Monitored the copy job until it reached Completed status.
+- Verified that the copied recovery point was available in the destination backup vault.
 
 ### 7. S3 Versioning and Lifecycle Management
 

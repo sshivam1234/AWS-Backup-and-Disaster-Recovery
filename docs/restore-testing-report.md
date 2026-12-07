@@ -1,0 +1,91 @@
+# AWS Backup and Disaster Recovery - Restore Testing Report
+
+## 1. Project Overview
+
+This document describes the restore testing performed as part of the AWS Backup and Disaster Recovery project.
+
+The objective was to verify that backed-up AWS resources could be restored successfully during disaster recovery scenarios.
+
+## 2. Restore Testing Environment
+
+| Configuration | Details |
+|---|---|
+| Primary Region | Mumbai (`ap-south-1`) |
+| Disaster Recovery Region | N. Virginia (`us-east-1`) |
+| Source Backup Vault | `Project4-Backup-Vault` |
+| DR Backup Vault | `Project4-DR-Vault` |
+
+## 3. EC2 Recovery Testing
+
+### Recovery Activities
+
+- Used an available EC2 recovery point.
+- Performed EC2 restore testing.
+- Verified the restored EC2 instance.
+- Checked the instance running status.
+- Tested web server availability using its public IP address.
+
+### Expected Result
+
+The restored EC2 instance should become available and the web application should be accessible.
+
+## 4. EFS Recovery Testing
+
+### Recovery Activities
+
+- Selected an EFS recovery point.
+- Restored the EFS file system.
+- Created a new EFS file system.
+- Mounted the restored file system on the recovery EC2 instance.
+- Verified restored files and their contents.
+
+### Restored Files
+
+- `test.txt`
+- `server2.txt`
+
+### Expected Result
+
+The restored EFS file system should be mountable and the original backed-up files should be accessible.
+
+## 5. RDS Recovery Testing
+
+### Recovery Activities
+
+- Selected the RDS recovery point.
+- Restored the database into a separate DB instance.
+- Checked the restored database status.
+
+### Expected Result
+
+The restored RDS database should reach Available status.
+
+## 6. S3 Recovery Testing
+
+### Recovery Activities
+
+- Selected the S3 recovery point.
+- Restored the backup into a separate destination bucket.
+- Destination Bucket: `newbucket-project4recovery`.
+- Verified the restore job status.
+- Checked the restored bucket and objects.
+- Confirmed that the original S3 bucket remained unchanged.
+
+### Expected Result
+
+The destination bucket should contain the restored objects without modifying the original bucket.
+
+## 7. Restore Testing Summary
+
+| AWS Resource | Recovery Activity | Verification |
+|---|---|---|
+| EC2 | Restored EC2 instance | Instance and web server checked |
+| EFS | Restored file system | Files and contents verified |
+| RDS | Restored database | Status Available |
+| S3 | Restored to new bucket | Bucket and objects verified |
+
+## 8. Conclusion
+
+Restore testing demonstrated the recovery process for EC2, EFS, RDS, and S3 resources.
+
+The testing helped verify backup availability, recovery procedures, and the importance of maintaining a disaster recovery solution.

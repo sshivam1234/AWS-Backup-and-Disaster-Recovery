@@ -25,9 +25,11 @@ The objective was to verify that backed-up AWS resources could be restored succe
 - Checked the instance running status.
 - Tested web server availability using its public IP address.
 
-### Expected Result
+### **Actual Result**
 
-The restored EC2 instance should become available and the web application should be accessible.
+- The restored EC2 instance reached Running status.
+- Accessed the recovery web server using its public IP address.
+- Verified that the recovery web page was accessible successfully.
 
 ## 4. EFS Recovery Testing
 

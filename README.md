@@ -20,21 +20,21 @@ The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup c
 - Perform backup restoration and recovery testing.
 - Troubleshoot IAM permission issues.
 
-## AWS Services Used
+## **AWS Services Used**
 
-| AWS Service                  | Purpose                                  |
-| ---------------------------- | ---------------------------------------- |
-| Amazon EC2                   | Application and recovery servers         |
-| Amazon EFS                   | Shared file storage                      |
-| Amazon RDS                   | Managed MySQL database                   |
-| Amazon S3                    | Object storage and backup data           |
-| AWS Backup                   | Centralized backup management            |
-| AWS Backup Vault             | Secure backup recovery points            |
-| AWS Backup Cross-Region Copy | Disaster recovery                        |
-| Amazon SNS                   | Email notifications                      |
-| Amazon EventBridge           | Backup, copy, and restore failure events |
-| Amazon CloudWatch            | Monitoring, alarms, and dashboards       |
-| AWS IAM                      | Permissions and access management        |
+| **AWS Service** | **Purpose** |
+|---|---|
+| Amazon EC2 | Application and recovery servers |
+| Amazon EFS | Shared file storage |
+| Amazon RDS | Managed MySQL database |
+| Amazon S3 | Object storage, backup data, and versioning |
+| AWS Backup | Centralized backup management and cross-region copy |
+| AWS Backup Vault | Secure backup recovery points |
+| Amazon SNS | Email notifications |
+| Amazon EventBridge | Backup, copy, and restore failure events |
+| Amazon CloudWatch | Monitoring, alarms, and dashboards |
+| AWS IAM | Permissions and access management |
+
 
 ## Project Architecture
 

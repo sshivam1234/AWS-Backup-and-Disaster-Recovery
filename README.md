@@ -65,7 +65,7 @@ flowchart TB
 
     subgraph DR["Disaster Recovery Region - N. Virginia (us-east-1)"]
         DRVAULT["Project4-DR-Vault"]
-        RECOVERY["Disaster Recovery"]
+        RECOVERY["EC2 Recovery from Copied Recovery Point"]
         DRVAULT --> RECOVERY
     end
 

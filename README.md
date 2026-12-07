@@ -106,12 +106,14 @@ flowchart TB
 - Configured AWS Backup protection.
 - Restored the database into a separate recovery instance.
 
-### 4. S3 Setup
+### **4. S3 Setup**
 
 - Created an S3 bucket named `project4-backup-shivam-2026`.
 - Enabled bucket versioning.
-- Configured S3 backup and restore operations.
-- Created an S3 lifecycle rule.
+- Configured separate S3 backup and restore operations.
+- Restored S3 backup data into a new recovery bucket named `newbucket-project4recovery`.
+- Created an S3 lifecycle rule to manage noncurrent object versions and incomplete multipart uploads.
+- Verified the S3 restore operation and recovered objects.
 
 ### 5. AWS Backup Configuration
 

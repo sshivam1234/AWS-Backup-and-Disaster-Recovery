@@ -69,7 +69,7 @@ flowchart TB
         DRVAULT --> RECOVERY
     end
 
-    VAULT -->|"Cross-Region Copy"| DRVAULT
+    VAULT -->|"Manual EC2 Recovery Point Copy"| DRVAULT
 
     subgraph MONITORING["Monitoring and Notifications"]
         CW["Amazon CloudWatch"]

@@ -39,13 +39,13 @@ The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup c
 ## Project Architecture
 
 
-```mermaid
+
 flowchart TB
+
     subgraph PRIMARY["Primary AWS Region - Mumbai (ap-south-1)"]
         EC2["Amazon EC2"]
         EFS["Amazon EFS"]
         RDS["Amazon RDS"]
-        S3["Amazon S3"]
 
         BACKUP["AWS Backup"]
         VAULT["Project4-Backup-Vault"]
@@ -53,8 +53,11 @@ flowchart TB
         EC2 --> BACKUP
         EFS --> BACKUP
         RDS --> BACKUP
-        S3 --> BACKUP
         BACKUP --> VAULT
+
+        S3["Amazon S3"]
+        S3BACKUP["Separate S3 Backup and Restore Workflow"]
+        S3 --> S3BACKUP
     end
 
     subgraph DR["Disaster Recovery Region - N. Virginia (us-east-1)"]
@@ -75,7 +78,7 @@ flowchart TB
         EB --> SNS
         SNS --> EMAIL
     end
-```
+
 
 
 ## Implementation Steps

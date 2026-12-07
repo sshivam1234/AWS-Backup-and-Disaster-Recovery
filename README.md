@@ -270,18 +270,20 @@ Contains restore job, restored EC2 instance, application verification, and EFS r
 
 [View Restore Testing Screenshots](https://github.com/sshivam1234/AWS-Backup-and-Disaster-Recovery/tree/main/screenshots/04-restore-testing)
 
-## Project Outcomes
+## **Project Outcomes**
 
 - Implemented centralized AWS backup management.
-- Configured scheduled daily backups.
-- Implemented cross-region backup copies.
-- Protected EC2, EFS, RDS, and S3 resources.
-- Configured S3 versioning and lifecycle management.
-- Restored EC2, EFS, RDS, and S3 resources.
+- Configured scheduled daily backups for EC2, EFS, and RDS.
+- Implemented manual cross-region backup copying.
+- Protected EC2, EFS, and RDS through AWS Backup.
+- Configured separate S3 backup and restore operations.
+- Implemented S3 versioning and lifecycle management.
+- Successfully restored EC2, EFS, RDS, and S3 resources.
 - Configured SNS email notifications.
 - Created EventBridge failure-event rules.
 - Implemented CloudWatch CPU alarms and monitoring dashboard.
 - Troubleshot real-world IAM permission errors.
+
 
 ## Skills Demonstrated
 

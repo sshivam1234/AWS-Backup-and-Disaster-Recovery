@@ -12,7 +12,7 @@ The primary AWS Region is Mumbai (`ap-south-1`), with disaster recovery backup c
 
 - Implement centralized AWS backup management.
 - Configure automated daily backups.
-- Protect EC2, EFS, RDS, and S3 data.
+- Protect EC2, EFS, and RDS through the configured AWS Backup plan, and protect S3 data through separate backup and versioning workflows.
 - Implement cross-region disaster recovery.
 - Configure S3 versioning and lifecycle management.
 - Monitor backup activities and failures.

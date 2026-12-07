@@ -84,14 +84,14 @@ The objective was to verify that backed-up AWS resources could be restored succe
 - Confirmed that the restored objects were accessible.
 - Verified that the original S3 bucket remained unchanged.
 
-## 7. Restore Testing Summary
+## **7. Restore Testing Summary**
 
-| AWS Resource | Recovery Activity | Verification |
+| **AWS Resource** | **Recovery Activity** | **Actual Verification Result** |
 |---|---|---|
-| EC2 | Restored EC2 instance | Instance and web server checked |
-| EFS | Restored file system | Files and contents verified |
-| RDS | Restored database | Status Available |
-| S3 | Restored to new bucket | Bucket and objects verified |
+| EC2 | Restored EC2 instance | Running status and web page accessibility verified |
+| EFS | Restored file system | Mounted successfully; `test.txt` and `server2.txt` verified |
+| RDS | Restored database | Restored DB instance reached Available status |
+| S3 | Restored to new bucket | Restore completed; bucket and objects verified |
 
 ## 8. Conclusion
 

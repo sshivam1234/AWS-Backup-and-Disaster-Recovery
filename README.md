@@ -183,36 +183,36 @@ Created CloudWatch dashboard:
 
 The dashboard displays CPU utilization metrics for all three EC2 instances.
 
-## Disaster Recovery and Restore Testing
+## **Disaster Recovery and Restore Testing**
 
-### 1. EC2 Recovery
+### **1. EC2 Recovery**
 
-- Verified the recovery EC2 instance was running.
-- Tested the web server using its public IP address.
-- Confirmed recovery web page availability.
+- Verified that the recovery EC2 instance was running.
+- Accessed the recovery web server using its public IP address.
+- Confirmed that the recovery web page was accessible successfully.
 
-### 2. EFS Recovery
+### **2. EFS Recovery**
 
 - Restored EFS from an AWS Backup recovery point.
-- Created a new EFS file system.
-- Mounted the restored file system on the recovery EC2 instance.
-- Verified restored files and their contents.
+- Created a new EFS file system for recovery.
+- Mounted the restored EFS file system on the recovery EC2 instance.
+- Verified that the restored files were accessible and their contents were correct.
 
 **Restored Files:**
 
 - `test.txt`
 - `server2.txt`
 
-### 3. RDS Recovery
+### **3. RDS Recovery**
 
 - Restored the RDS recovery point into a separate database instance.
-- Confirmed that the restored database status was Available.
+- Verified that the restored database instance reached Available status.
 
-### 4. S3 Recovery
+### **4. S3 Recovery**
 
-- Restored the S3 backup into a new bucket: `newbucket-project4recovery`.
-- Confirmed that the restore job completed successfully.
-- Verified that the restored bucket and objects were available.
+- Restored the S3 backup into a new bucket named `newbucket-project4recovery`.
+- Verified that the restore job completed successfully.
+- Confirmed that the restored bucket and objects were accessible.
 - Kept the original S3 bucket unchanged.
 
 ## Troubleshooting and IAM Permission Fix

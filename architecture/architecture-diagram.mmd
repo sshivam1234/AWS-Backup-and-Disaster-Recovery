@@ -1,0 +1,39 @@
+
+flowchart TB
+
+    subgraph PRIMARY["Primary AWS Region - Mumbai (ap-south-1)"]
+        EC2["Amazon EC2"]
+        EFS["Amazon EFS"]
+        RDS["Amazon RDS"]
+        S3["Amazon S3"]
+
+        BACKUP["AWS Backup"]
+        VAULT["Project4-Backup-Vault"]
+
+        EC2 --> BACKUP
+        EFS --> BACKUP
+        RDS --> BACKUP
+        S3 --> BACKUP
+
+        BACKUP --> VAULT
+    end
+
+    subgraph DR["Disaster Recovery Region - N. Virginia (us-east-1)"]
+        DRVAULT["Project4-DR-Vault"]
+        RECOVERY["Disaster Recovery"]
+
+        DRVAULT --> RECOVERY
+    end
+
+    VAULT -->|"Cross-Region Copy"| DRVAULT
+
+    subgraph MONITORING["Monitoring and Notifications"]
+        CW["Amazon CloudWatch"]
+        EB["Amazon EventBridge"]
+        SNS["Amazon SNS"]
+        EMAIL["Email Alerts"]
+
+        CW --> SNS
+        EB --> SNS
+        SNS --> EMAIL
+    end

@@ -243,33 +243,33 @@ The initial S3 restore failed with an access-denied error for:
 
 **Key Learning:** AWS Backup requires appropriate IAM permissions for both backup and restore operations.
 
-## Project Screenshots
+## **Project Screenshots**
 
 Implementation screenshots are organized into the following folders.
 
-### 1. Backup Configuration
+### **1. Backup Configuration**
 
 Contains AWS Backup dashboard, backup plan, daily backup rule, retention policy, resource assignment, backup vault, and completed backup job.
 
-[View Backup Configuration Screenshots](screenshots/01-backup-configuration/)
+[View Backup Configuration Screenshots](https://github.com/sshivam1234/AWS-Backup-and-Disaster-Recovery/tree/main/screenshots/01-backup-configuration)
 
-### 2. Cross-Region Disaster Recovery
+### **2. Cross-Region Disaster Recovery**
 
 Contains destination vault, cross-region copy configuration, completed copy job, and destination recovery point.
 
-[View Cross-Region Disaster Recovery Screenshots](screenshots/02-cross-region-disaster-recovery/)
+[View Cross-Region Disaster Recovery Screenshots](https://github.com/sshivam1234/AWS-Backup-and-Disaster-Recovery/tree/main/screenshots/02-cross-region-disaster-recovery)
 
-### 3. S3 Versioning and Lifecycle Management
+### **3. S3 Versioning and Lifecycle Management**
 
 Contains S3 bucket overview, versioning configuration, lifecycle configuration, and enabled lifecycle rule.
 
-[View S3 Screenshots](screenshots/03-s3-versioning-lifecycle/)
+[View S3 Screenshots](https://github.com/sshivam1234/AWS-Backup-and-Disaster-Recovery/tree/main/screenshots/03-s3-versioning-lifecycle)
 
-### 4. Restore Testing
+### **4. Restore Testing**
 
 Contains restore job, restored EC2 instance, application verification, and EFS recovery evidence where applicable.
 
-[View Restore Testing Screenshots](screenshots/04-restore-testing/)
+[View Restore Testing Screenshots](https://github.com/sshivam1234/AWS-Backup-and-Disaster-Recovery/tree/main/screenshots/04-restore-testing)
 
 ## Project Outcomes
 
